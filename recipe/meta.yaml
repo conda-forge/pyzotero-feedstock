@@ -1,5 +1,5 @@
 {% set name = "pyzotero" %}
-{% set version = "1.17.2" %}
+{% set version = "1.18.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 525b854c3ec8e397cb77826a2fedc3f08099739131ea0b84289184cd7bfa4070
+  sha256: a58bb25727c4bd750048dc18cf6d12a5b597995be7c4454b6e4b3dae817fa6aa
 
 build:
   noarch: python
